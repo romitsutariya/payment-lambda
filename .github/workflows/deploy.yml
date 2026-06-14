@@ -16,7 +16,7 @@ permissions:
 env:
   AWS_REGION: us-east-1
   PYTHON_VERSION: "3.12"
-  NODE_VERSION: "20"
+  NODE_VERSION: "24"
 
 jobs:
   # ── 1. Lint & unit tests ─────────────────────────────────────────────────
